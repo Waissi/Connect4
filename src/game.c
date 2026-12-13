@@ -44,13 +44,13 @@ static void draw(void) {
 }
 
 void load_game(void) {
-  InitWindow(WINDOW_WIDTH, WINDOW_HEIGHT, "Connect 4");
   init_board();
   message = yellowPlays;
   gameOver = false;
 }
 
 void run_game(void) {
+  InitWindow(WINDOW_WIDTH, WINDOW_HEIGHT, "Connect 4");
   while (!WindowShouldClose()) {
     update();
     draw();
